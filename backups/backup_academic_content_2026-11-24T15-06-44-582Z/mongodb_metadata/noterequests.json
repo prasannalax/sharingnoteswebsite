@@ -1,0 +1,47 @@
+[
+  {
+    "_id": "6ae4bb5f423577974e02a768",
+    "requester": "6ae4bb5f423577974e02a756",
+    "requesterName": "Alex Rivera",
+    "department": "CSE",
+    "section": "CSE 3",
+    "semester": "Semester 5",
+    "subject": "Computer Networks",
+    "topic": "Sliding Window Protocols (Go-Back-N & Selective Repeat)",
+    "classDate": "2026-09-25T00:00:00.000Z",
+    "description": "Missed class due to placement interview. Need handwritten notes with sequence number diagrams.",
+    "status": "Fulfilled",
+    "responses": [
+      {
+        "note": "6ae89713894a2155a7322212",
+        "responder": "6ae4cb9e1bc0fcfc0eaf38a4",
+        "responderName": "Prasanna Pallela",
+        "message": "",
+        "createdAt": "2026-11-02T13:58:43.195Z",
+        "_id": "6ae89713894a2155a7322214"
+      }
+    ],
+    "createdAt": "2026-10-30T15:44:31.824Z",
+    "updatedAt": "2026-11-02T13:58:43.209Z",
+    "__v": 1,
+    "fulfilledBy": "6ae4cb9e1bc0fcfc0eaf38a4",
+    "fulfilledNote": "6ae89713894a2155a7322212"
+  },
+  {
+    "_id": "6ae8926a3f8569ce54c194df",
+    "requester": "6ae892273f8569ce54c194b5",
+    "requesterName": "anjani",
+    "department": "CSE",
+    "section": "CSE 2",
+    "semester": "Semester 5",
+    "subject": "Computer Networks",
+    "topic": "routers",
+    "classDate": "2026-12-01T00:00:00.000Z",
+    "description": "",
+    "status": "Pending",
+    "responses": [],
+    "createdAt": "2026-11-02T13:38:50.860Z",
+    "updatedAt": "2026-11-02T13:38:50.860Z",
+    "__v": 0
+  }
+]

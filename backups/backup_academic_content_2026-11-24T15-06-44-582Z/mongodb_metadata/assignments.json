@@ -1,0 +1,42 @@
+[
+  {
+    "_id": "6ae4bb5f423577974e02a76a",
+    "title": "Computer Networks Lab 3: Packet Sniffing & TCP Analysis",
+    "description": "Analyze captured network traffic using Wireshark for all CSE sections.",
+    "subject": "Computer Networks",
+    "department": "CSE",
+    "targetSection": "All CSE Sections",
+    "semester": "Semester 5",
+    "deadline": "2026-11-06T15:44:31.825Z",
+    "createdBy": "6ae4bb5f423577974e02a752",
+    "creatorName": "Prof. Sarah Jenkins",
+    "attachmentUrl": "/uploads/assignments/wireshark_lab_handout.txt",
+    "originalFileName": "wireshark_lab_handout.txt",
+    "completedBy": [
+      "6ae4bb5f423577974e02a756"
+    ],
+    "isClosed": false,
+    "createdAt": "2026-10-30T15:44:31.828Z",
+    "updatedAt": "2026-10-30T15:44:31.828Z",
+    "__v": 0
+  },
+  {
+    "_id": "6ae4bb5f423577974e02a76b",
+    "title": "Data Mining Mini-Project: Frequent Pattern Analysis (CSE 3)",
+    "description": "Implement Apriori algorithm in Python. Specific to CSE 3 lab batch.",
+    "subject": "Data Mining",
+    "department": "CSE",
+    "targetSection": "CSE 3",
+    "semester": "Semester 5",
+    "deadline": "2026-11-13T15:44:31.826Z",
+    "createdBy": "6ae4bb5f423577974e02a752",
+    "creatorName": "Prof. Sarah Jenkins",
+    "attachmentUrl": "",
+    "originalFileName": "",
+    "completedBy": [],
+    "isClosed": false,
+    "createdAt": "2026-10-30T15:44:31.828Z",
+    "updatedAt": "2026-10-30T15:44:31.828Z",
+    "__v": 0
+  }
+]

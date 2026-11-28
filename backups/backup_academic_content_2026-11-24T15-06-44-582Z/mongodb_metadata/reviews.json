@@ -1,0 +1,26 @@
+[
+  {
+    "_id": "6ae4bb5f423577974e02a765",
+    "note": "6ae4bb5f423577974e02a760",
+    "user": "6ae4bb5f423577974e02a756",
+    "userName": "Alex Rivera",
+    "userRole": "student",
+    "rating": 4.5,
+    "comment": "Very neat notes for A* search, thanks Maria!",
+    "createdAt": "2026-10-30T15:44:31.821Z",
+    "updatedAt": "2026-10-30T15:44:31.821Z",
+    "__v": 0
+  },
+  {
+    "_id": "6ae4bb5f423577974e02a764",
+    "note": "6ae4bb5f423577974e02a75c",
+    "user": "6ae4bb5f423577974e02a756",
+    "userName": "Alex Rivera",
+    "userRole": "student",
+    "rating": 5,
+    "comment": "Great explanation on CSMA/CD and collision handling!",
+    "createdAt": "2026-10-30T15:44:31.821Z",
+    "updatedAt": "2026-10-30T15:44:31.821Z",
+    "__v": 0
+  }
+]
